@@ -1,0 +1,7 @@
+build/
+.pio/
+*.user
+*.user.*
+*.o
+Makefile
+SmartDoor
